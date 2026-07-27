@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: desafio-itau
+
+  datasource:
+    username: ${DATABASE_USERNAME:postgres}
+    password: ${DATABASE_PASSWORD:1234@Mudar}
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/desafio_itau}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8081
